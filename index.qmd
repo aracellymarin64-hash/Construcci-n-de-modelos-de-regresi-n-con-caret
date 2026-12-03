@@ -43,7 +43,7 @@ knitr:
 #| echo: false
 #| results: asis
 if (file.exists("Logo_Esap.png")) {
-  cat('<div style="position:absolute; top:10px; right:10px;"><img src="Logo_Esap.png" width="170" alt="Logo ESAP"></div>')
+  cat('<div style="position:absolute; top:10px; right:10px;"><img src="Logo_Esap.png" width="180" alt="Logo ESAP"></div>')
 }
 ```
 
